@@ -5,7 +5,7 @@ SoleCopy finds exact duplicate files on Windows PCs, USB drives and network driv
 This page holds only the installer. The source code is not public.
 
 - Website and help: https://solecopy.innoviztatechnologies.com
-- Download: see [Releases](https://github.com/Shawn2099/solecopy-downloads/releases/latest)
+- Download: see [Releases](https://github.com/innovizta-technologies/solecopy-downloads/releases/latest)
 - Works on 64-bit Windows 10 (1607 or newer), Windows 11, and Windows Server 2016 or newer
 - Support: support@innoviztatechnologies.com
 
