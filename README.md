@@ -9,8 +9,8 @@ This page holds only the installer. The source code is not public.
 - Works on 64-bit Windows 10 (1607 or newer), Windows 11, and Windows Server 2016 or newer
 - Support: support@innoviztatechnologies.com
 
-SHA-256 of SoleCopy_1.0.3_x64_en-US.msi:
+SHA-256 of SoleCopy_1.0.4_x64_en-US.msi:
 
-`4a7ee3f327fe890c0bf6fb93e5b343feb22c51c2487b16e964dc550591341448`
+`a0f35e1b3966b16d03763c324346d6277078bac9505ff6716b46af6feb5a564d`
 
 © Innovizta Technologies
